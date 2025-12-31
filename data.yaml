@@ -1,0 +1,10 @@
+names:
+- healthy_plant
+- yellow_leaf
+- yellow_plant
+- stressed_plant
+nc: 4
+path: C:\Users\gopik\OneDrive\Desktop\pricision agri detection\dataset
+test: test/images
+train: train/images
+val: valid/images
